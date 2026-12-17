@@ -2,7 +2,7 @@ import { user, user, user, User } from "../models/user.models.js";
 import { ApiResponse } from "../utils/api-response.js";
 import { ApiError } from "../utils/api-error.js";
 import { asynchandler } from "../utils/async-handler.js";
-import { emailVerificationMailgenContent, sendEmail } from "../utils/mail.js";
+import { emailVerificationMailgenContent, forgotPasswordMailgenContent, sendEmail } from "../utils/mail.js";
 import { json } from "express";
 import { validate } from "../middlewares/validator.middleware.js";
 import {jwt} from "jsonwebtoken"
